@@ -11,4 +11,4 @@ Development Tools:<br />
 [Unicorn Simulink Interface](https://github.com/unicorn-bi/Unicorn-Suite-1.18/wiki/Unicorn-Simulink-Interface)<br />
 
 Issues:<br/>
-[Unicron Issues](https://github.com/unicorn-bi/Unicorn-Suite-1.18/issues)<br />
+[Unicorn Issues](https://github.com/unicorn-bi/Unicorn-Suite-1.18/issues)<br />
